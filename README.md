@@ -1,4 +1,4 @@
-##### The output of every command executed for any task must be appended >> to the results.txt file.
+##### The output of every command executed for any task must be appended >> to the results.txt file..
 
 ##### Part 1: sed Operations
 
