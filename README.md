@@ -40,7 +40,7 @@
 
 ##### 6. Print lines 10 through 20 from /etc/passwd Display line numbers alongside each line.
 
-###### `awk -F ":" 'NR >= 10 && NR <= 20' /etc/passwd >> results.txt`
+###### `awk -F ":" 'NR >= 10 && NR <= 20 {print NR,$0}' /etc/passwd >> results.txt`
 
 
 
